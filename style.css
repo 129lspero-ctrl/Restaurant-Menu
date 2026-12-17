@@ -1,0 +1,44 @@
+body{
+  margin:0;
+  background-color:burlywood;
+  font-family: georgia, serif;
+  color:black;
+}
+  #header {
+  background-color:burlywood;
+    text-align:center;
+    padding:70px 30px;
+  }
+  #footer {
+    background-color:burlywood;
+    text-align:center;
+    padding: 70px 30px;
+    color:black;
+  }
+  #footer p {
+  margin: 6px 0;
+  }
+  .category{
+    padding: 70px 30px;
+  }
+  #Appetizers{
+    background-color:rgba(255, 68, 0, 0.582);
+  }
+  #Appetizers h2,
+  #Appetizers .price {
+    color:black;
+}
+#Entrees {
+  background-color:rgba(165, 42, 42, 0.801);
+}
+  #Entrees .price {
+    color:black;
+  }
+  #Beverges {
+    background-color:beige;
+  }
+  #Beverges
+  #Beverges.price {
+    color:black;
+  }
+  
